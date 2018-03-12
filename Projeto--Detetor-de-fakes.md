@@ -1,0 +1,1 @@
+O projeto consta de fazer um sistema que possa detectar vídeos que possuem poucos suscritos e muitas visitas na secao de em alta do youtube e poder avaliar se usa bots.
