@@ -1,0 +1,1 @@
+O projeto consta de fazer uma plataforma de compartilhamento de imagens simples, as imagens serao filtradas por categoría estas imagens estarao disponiveis a todos os usuarios da plataforma os quais podem interagir comentando ou dando like
